@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;   /* FIX: stops horizontal scrolling */
+}
+
+.container {
+    height: 100%;
+    width: 100%;          /* FIXED: removed 100vw */
+    background: #f7f0f3;
+    background: radial-gradient(circle, rgba(247, 240, 243, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+
+.navContainer {
+    width: 100%;          /* FIXED */
+    background: linear-gradient(90deg, rgba(180, 58, 70, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    min-height: 80px;
+}
+
+#navList {
+    list-style: none;
+    font-size: large;
+    display: flex;
+    justify-content: space-around;
+}
+
+#navLogo {
+    font-size: 60px;
+    margin-left: 15px;
+    align-items: center;
+    margin-top: 6px;
+    color: rgb(128, 0, 0);
+    font-weight: 800;
+}
+
+#options {
+    font-size: 25px;
+    margin-right: 15px;
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.contentBox {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 3rem;
+    box-shadow: 1px 3px 30px black;
+    max-width: 100%;     /* FIX */
+}
+
+footer {
+    width: 100%;
+}
+
+.footerBox {
+    background: linear-gradient(90deg, rgba(180, 58, 70, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    min-height: 40px;
+    text-align: center;
+}
+
+.footerBox p {
+    color: azure;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.item {
+    display: flex;
+    margin-left: 20px;
+}
+
+.rightBox {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;   /* images stay on right border */
+    gap: 20px;
+}
+
+.rightBox img {
+    width: 300px;     /* increased width */
+    height: 200px;    /* increased height */
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.6s ease;
+}
+
+.rightBox img:hover {
+    transform: scale(1.1);
+}
+
+
+.leftBox {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.leftBox h2 {
+    font-size: 2rem;
+    color: darkred;
+}
+
+.leftBox h3 {
+    color: darkblue;
+}
+
+.ingBox {
+    font-size: 1.3rem;
+}
+
+.recipeBox {
+    font-size: 1.1rem;
+}
